@@ -1,0 +1,3 @@
+NSCameraUsageDescription = "To update profile picture.";
+NSPhotoLibraryUsageDescription = "To upload user profile photo.";
+PermissionGroupNotification = "To get updates.";

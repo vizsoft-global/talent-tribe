@@ -1,0 +1,158 @@
+{
+  "project_info": {
+    "project_number": "587479293947",
+    "project_id": "talent-tribe-bmgk15",
+    "storage_bucket": "talent-tribe-bmgk15.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587479293947:android:8c1e648103f809898ef55e",
+        "android_client_info": {
+          "package_name": "com.mycompany.talenttribe"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "587479293947-5dhblpal652pf0jdvnnjtuqmetvt8ej1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.talenttribe",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "587479293947-63fmul91ki69cqls8clp8ve1l0cvfml7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOq2uSdfdcIXnjJV6hFIMmPG2hNyXo0oQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "587479293947-0ojhsnv2n5an5vgt4dq2ikggllsl9uu7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "587479293947-a5a6b0psp5223h4b1p8ur3pl8pt3v027.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.talenttribe"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587479293947:android:65c13731a6746adf8ef55e",
+        "android_client_info": {
+          "package_name": "com.talenttribe.admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "587479293947-518km59h3cslrt3l2vja2pntvp11q2ks.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.talenttribe.admin",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "587479293947-63fmul91ki69cqls8clp8ve1l0cvfml7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOq2uSdfdcIXnjJV6hFIMmPG2hNyXo0oQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "587479293947-0ojhsnv2n5an5vgt4dq2ikggllsl9uu7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "587479293947-a5a6b0psp5223h4b1p8ur3pl8pt3v027.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.talenttribe"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587479293947:android:7dc3b8a5b2d10c4d8ef55e",
+        "android_client_info": {
+          "package_name": "com.talenttribe.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "587479293947-bbul9gimlfvkrf0n481lltksd2849ljl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.talenttribe.app",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "587479293947-ess1gdmq0j1gu6utdats31t9s3fql34v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.talenttribe.app",
+            "certificate_hash": "44d3668a54ae4b0474cfa5a98155d66456da0304"
+          }
+        },
+        {
+          "client_id": "587479293947-iehf8e81l0cflqufvc4jpvh2kjcl0da2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.talenttribe.app",
+            "certificate_hash": "7225bdbea5aefab8e3852ef2b3af5d8c533bff4d"
+          }
+        },
+        {
+          "client_id": "587479293947-63fmul91ki69cqls8clp8ve1l0cvfml7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOq2uSdfdcIXnjJV6hFIMmPG2hNyXo0oQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "587479293947-0ojhsnv2n5an5vgt4dq2ikggllsl9uu7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "587479293947-a5a6b0psp5223h4b1p8ur3pl8pt3v027.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.talenttribe"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

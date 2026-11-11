@@ -1,0 +1,2 @@
+NSCameraUsageDescription = "لتحديث الصورة الشخصية.";
+NSPhotoLibraryUsageDescription = "لتحميل صورة الملف الشخصي للمستخدم";
