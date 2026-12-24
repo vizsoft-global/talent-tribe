@@ -1,0 +1,29 @@
+name: Sync main to other repo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-main
+
+jobs:
+  sync:
+    # Stops the copied workflow from running in the target repo
+    if: github.repository == 'vizsoft-global/talent-tribe'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get main from this repo
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Push main to target repo
+        env:
+          SYNC_TOKEN: ${{ secrets.REPO_SYNC_TOKEN }}
+          TARGET_REPO: itdevs-almusallam/Talenttribe-app
+        run: git push "https://x-access-token:${SYNC_TOKEN}@github.com/${TARGET_REPO}.git" main:main
